@@ -14,6 +14,7 @@ supported agentic coding tools.
 - **[Cursor](#cursor)** — `.mdc` rule files in `cursor/`
 - **[Aider](#aider)** — `CONVENTIONS.md` in `aider/`
 - **[Windsurf](#windsurf)** — `.windsurfrules` in `windsurf/`
+- **[Codex](#codex)** — `SKILL.md` files in `codex/`
 
 ## Quick Install
 
@@ -172,3 +173,21 @@ cd /your/project && /path/to/agency-agents/scripts/install.sh --tool windsurf
 ```
 
 See [windsurf/README.md](windsurf/README.md) for details.
+
+---
+
+## Codex
+
+Each agent becomes a Codex skill in `integrations/codex/<agent-slug>/SKILL.md`.
+
+Generate the Codex files with:
+
+```bash
+./scripts/convert.sh --tool codex
+```
+
+Codex install paths can vary by local setup, so this first integration only
+provides the generated skill artifacts. Copy the desired skill directories into
+your Codex skills location manually.
+
+See [codex/README.md](codex/README.md) for details.
